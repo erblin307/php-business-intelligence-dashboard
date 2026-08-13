@@ -1,0 +1,20 @@
+# ---- Bërthama e punës me të dhëna ----
+pandas>=2.0.0            # lexim/manipulim i dataset-it (DataFrame)
+numpy>=1.24.0            # operacione numerike, bazë e pandas dhe sklearn
+
+# ---- Machine Learning ----
+scikit-learn>=1.3.0      # TF-IDF, Logistic Regression, Naive Bayes, metrikat
+joblib>=1.3.0            # ruajtja/ngarkimi i modelit të trajnuar (.joblib)
+
+# ---- Përpunim teksti (NLP) ----
+nltk>=3.8.1              # stopwords + tokenization
+
+# ---- Vizualizim (confusion matrix, grafikë) ----
+matplotlib>=3.7.0
+seaborn>=0.13.0
+
+# ---- Ndërfaqja web ----
+streamlit>=1.30.0        # app.py: fut tekst -> merr parashikim live
+
+# ---- Eksplorim (opsionale, për notebooks/) ----
+jupyter>=1.0.0

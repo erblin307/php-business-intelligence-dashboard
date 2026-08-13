@@ -1,0 +1,32 @@
+# Virtual environment
+venv/
+.venv/
+env/
+
+# Python cache
+__pycache__/
+*.py[cod]
+*.egg-info/
+
+# Jupyter
+.ipynb_checkpoints/
+
+# Të dhëna të papërpunuara - NUK i vendosim në git (mund të jenë të mëdha / me licencë)
+data/raw/*
+!data/raw/.gitkeep
+data/processed/*
+!data/processed/.gitkeep
+
+# Modelet e trajnuara - binare, rigjenerohen me `python -m src.train`
+models/*
+!models/.gitkeep
+
+# Figurat e gjeneruara automatikisht (screenshot-et e README-së i mbajmë veç)
+reports/figures/*
+!reports/figures/.gitkeep
+
+# NLTK data e shkarkuar lokalisht
+nltk_data/
+
+# Sistemi
+.DS_Store
