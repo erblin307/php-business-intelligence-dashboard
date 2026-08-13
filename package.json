@@ -1,0 +1,25 @@
+{
+  "name": "echonix-it-assistant",
+  "version": "0.1.0",
+  "private": true,
+  "description": "Asistenti virtual i Echonix IT — shërbimi LLM mbi Claude API.",
+  "license": "MIT",
+  "type": "commonjs",
+  "main": "dist/services/llm.js",
+  "types": "dist/services/llm.d.ts",
+  "scripts": {
+    "build": "tsc",
+    "typecheck": "tsc --noEmit",
+    "test": "npm run build && node --test test/*.test.js"
+  },
+  "dependencies": {
+    "@anthropic-ai/sdk": "^0.117.1"
+  },
+  "devDependencies": {
+    "@types/node": "^22.0.0",
+    "typescript": "^7.0.0"
+  },
+  "engines": {
+    "node": ">=20"
+  }
+}
